@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Security Awareness Training"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Phishing often comes from a profile with a stolen face. Staff can check it."
